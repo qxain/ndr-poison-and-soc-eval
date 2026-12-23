@@ -1,0 +1,35 @@
+{
+  "arch": "x86_64 (ONNX Runtime C++ pinned to 8 threads)",
+  "rows_benchmarked": 1000000,
+  "peak_heap_mb": 2216.2,
+  "preprocess_1m_sec": 37.184,
+  "preprocess_flows_per_sec": 26893.4,
+  "onnx_rbf64_1m_sec": 0.1283,
+  "onnx_rbf64_flows_per_sec": 7796711.7,
+  "end_to_end_streaming_latencies": {
+    "1": {
+      "e2e_p50_ms": 12.067,
+      "e2e_p95_ms": 24.485,
+      "e2e_p99_ms": 32.139,
+      "e2e_flows_per_sec": 72.5
+    },
+    "64": {
+      "e2e_p50_ms": 16.964,
+      "e2e_p95_ms": 32.762,
+      "e2e_p99_ms": 36.883,
+      "e2e_flows_per_sec": 3370.2
+    },
+    "256": {
+      "e2e_p50_ms": 12.602,
+      "e2e_p95_ms": 14.28,
+      "e2e_p99_ms": 28.465,
+      "e2e_flows_per_sec": 19436.8
+    },
+    "2048": {
+      "e2e_p50_ms": 31.313,
+      "e2e_p95_ms": 35.274,
+      "e2e_p99_ms": 40.027,
+      "e2e_flows_per_sec": 64630.8
+    }
+  }
+}
