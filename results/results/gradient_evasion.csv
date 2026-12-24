@@ -1,0 +1,6 @@
+L2_budget,unconstrained_evasion_%,domain_constrained_evasion_%,evaded_but_flagged_by_proto_residual_%
+0.1,0.0,0.0,0.0
+0.25,6.64,0.0,0.0
+0.5,15.17,0.0,0.0
+1.0,20.85,0.0,0.0
+2.0,31.28,0.0,0.0
