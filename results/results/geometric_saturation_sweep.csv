@@ -1,8 +1,0 @@
-strategy,train_rows,top_ip_share_%,holdout_FP,holdout_FN_missed
-Service-Tuple Cap k=10,379,13.46,6154,145
-Service-Tuple Cap k=25,934,13.49,7742,143
-Service-Tuple Cap k=50,1859,13.5,9823,143
-Service-Tuple Cap k=100,3709,13.51,9198,143
-Service-Tuple Cap k=250,7795,14.03,6236,143
-Service-Tuple Cap k=500,11715,15.74,14375,143
-Service-Tuple Cap k=1000,18386,16.4,6548,143
