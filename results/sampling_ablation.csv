@@ -1,0 +1,6 @@
+strategy,train_rows,top_ip_share_%,holdout_FP,holdout_FN_missed
+1. Unthrottled Baseline,865941,87.58,1375,342278
+2. Flat 10k Flows/IP Cap,63724,15.69,5622,143
+3. Service-Cap (k=100) + Verified Quiet Upsample,4403,11.38,8804,143
+4. 50k Volume Flood (Unbounded),54403,94.0,4303,304127
+5. 50k Volume Flood (Influence-Bounded k=100),4503,11.38,11195,200940
